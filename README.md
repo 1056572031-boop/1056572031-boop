@@ -13,4 +13,4 @@
 
 [下载安装](https://skyrocket-downloads.pages.dev/) · [源码与说明](https://github.com/1056572031-boop/Skyrocket)
 
-仅 Apple 芯片、macOS 26 或更高版本。Beta，未公证。不连接券商，也不能下单。
+仅 Apple 芯片、macOS 26 或更高版本。未签名、未公证。不连接券商，也不能下单。
